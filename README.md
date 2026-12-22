@@ -102,5 +102,6 @@ I'm open to thoughtful conversations about software, development, systems, and p
 <img src="assets/footer.svg" alt="Built through curiosity. Improved through experience." width="100%">
 
 **Built through curiosity. Improved through experience.**
-![Quote](https://github-readme-quotes-bay.vercel.app/quote?theme=dark&animation=default&layout=default&font=default)
+[Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+[Venom](https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=FE428E,A9FEF7&height=200&section=footer&text=Hashan&fontSize=55&fontColor=FFFFFF&desc=Building%20cool%20stuff&descSize=20&descAlignY=65&animation=fadeIn)
 </div>
