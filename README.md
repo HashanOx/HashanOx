@@ -6,6 +6,9 @@
 
 **FULL-STACK DEVELOPER** · Independent builder · Curious by default
 
+[Venom Header](https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=FE428E,A9FEF7&height=200&section=header&text=Hashan&fontSize=55&fontColor=FFFFFF&desc=Building%20cool%20stuff&descSize=20&descAlignY=65&animation=fadeIn)
+
+
 </div>
 
 ---
