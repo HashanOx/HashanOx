@@ -103,4 +103,11 @@ I'm open to thoughtful conversations about software, development, systems, and p
 
 **Built through curiosity. Improved through experience.**
 
+[Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+[Jokes](https://readme-jokes.vercel.app/api)
+[3D](https://raw.githubusercontent.com/HashanOx/HashanOx/main/profile-3d-contrib/profile-green-animate.svg)
+
+[Activity](https://github-readme-activity-graph.vercel.app/graph?username=HashanOx&theme=react-dark&hide_border=true)
+
 </div>
