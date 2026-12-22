@@ -5,10 +5,6 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=850&color=22D3EE&center=true&vCenter=true&width=650&lines=Independent+Developer;Self-taught+%7C+Learn+by+doing;Build.+Experiment.+Understand.+Improve." alt="Animated introduction" width="100%">
 
 **FULL-STACK DEVELOPER** · Independent builder · Curious by default
-
-[Venom Header](https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=FE428E,A9FEF7&height=200&section=header&text=Hashan&fontSize=55&fontColor=FFFFFF&desc=Building%20cool%20stuff&descSize=20&descAlignY=65&animation=fadeIn)
-
-
 </div>
 
 ---
@@ -106,5 +102,4 @@ I'm open to thoughtful conversations about software, development, systems, and p
 
 **Built through curiosity. Improved through experience.**
 ![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-![Venom](https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=FE428E,A9FEF7&height=200&section=footer&text=Hashan&fontSize=55&fontColor=FFFFFF&desc=Building%20cool%20stuff&descSize=20&descAlignY=65&animation=fadeIn)
 </div>
