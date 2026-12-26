@@ -10,9 +10,9 @@ Upload the contents of this package to that repository, including the hidden `.g
 
 Edit `config/profile-config.json`:
 
-- `profile.githubUsername`: your GitHub username.
-- `contact.email`: an email address you are comfortable publishing.
-- `contact.whatsapp`: your WhatsApp number in international format, digits only.
+- `profile.githubUsername`: your GitHub username (currently `HashanOx`).
+- `contact.email`: an email address you are comfortable publishing (currently configured).
+- `contact.whatsapp`: your WhatsApp number in international format, digits only (currently configured).
 - `technologies`: your technology list.
 - `learning`: your current learning focus.
 - `projects.public`: add public project details when ready.
@@ -32,13 +32,7 @@ The generator uses Node.js built-in modules only; no npm installation is needed.
 
 ## 4. Configure README links
 
-Replace these placeholders in `README.md`:
-
-- `YOUR_GITHUB_USERNAME`
-- `YOUR_EMAIL`
-- `YOUR_WHATSAPP_NUMBER`
-
-For WhatsApp, use the full international number with country code, without `+`, spaces, or punctuation. If you do not want a contact method public, remove its link and badge rather than leaving a placeholder.
+This repository is already configured with HashanOx, the public email and the WhatsApp contact. If you fork or reuse this profile package, replace those links with your own details. For WhatsApp, use the full international number with country code, without `+`, spaces or punctuation. If you do not want a contact method public, remove its link and badge rather than leaving a placeholder.
 
 The JSON configuration customizes the animated banner and technology ticker while preserving their animation effects. The ticker supports up to 8 technology labels. README Markdown links must still be updated manually.
 
@@ -51,7 +45,7 @@ The workflow is `.github/workflows/snake.yml`.
 3. Run **Generate contribution snake** manually once.
 4. If publishing is denied, open Settings → Actions → General → Workflow permissions and allow read and write permissions.
 5. Confirm that the workflow creates the `output` branch.
-6. The README image uses `YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg`; replace both username placeholders with your actual username.
+6. The README image uses `HashanOx/HashanOx/output/github-contribution-grid-snake-dark.svg`; replace both username parts if you reuse this profile package under another account.
 
 The workflow also runs daily. It uses the repository owner as the GitHub username.
 

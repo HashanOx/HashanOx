@@ -35,7 +35,7 @@ let showcase = fs.readFileSync(showcasePath, "utf8");
 banner = banner
   .replace("HASHAN CHAMUDITHA", xml(profile.name || "Your Name"))
   .replace("FULL-STACK DEVELOPER", xml(profile.title || "Developer").toUpperCase())
-  .replace("Learn by building. Understand by experimenting. Improve through iteration.", xml(profile.heroTagline || "Learn by building. Understand by experimenting. Improve through iteration."));
+  .replace("Learn by building. Understand by experimenting. Improve through iteration.", xml(profile.heroTagline || profile.tagline || "Learn by building. Understand by experimenting. Improve through iteration."));
 
 const replacements = [
   ["#A78BFA", theme.primary], ["#22D3EE", theme.secondary], ["#F4F4F8", theme.text],

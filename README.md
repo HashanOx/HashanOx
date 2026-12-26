@@ -2,20 +2,63 @@
 
 <img src="assets/banner.svg" alt="Hashan Chamuditha — Full-Stack Developer" width="100%">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=850&color=22D3EE&center=true&vCenter=true&width=650&lines=Independent+Developer;Self-taught+%7C+Learn+by+doing;Build.+Experiment.+Understand.+Improve." alt="Animated introduction" width="100%">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=700&lines=Full-Stack+Developer;TypeScript+%7C+Node.js+%7C+Multi-platform+bots;Maintaining+%40hashanox%2Fsdk;Learn+by+building.+Improve+through+iteration." alt="Animated introduction" width="100%">
 
 **FULL-STACK DEVELOPER** · Independent builder · Curious by default
+
+[![npm](https://img.shields.io/npm/v/@hashanox/sdk?style=for-the-badge&logo=npm&label=npm&color=A78BFA&labelColor=0D0D18)](https://www.npmjs.com/package/@hashanox/sdk)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Node.js](https://img.shields.io/badge/Node.js-22%2B-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![License](https://img.shields.io/badge/License-MPL--2.0-22D3EE?style=for-the-badge&labelColor=0D0D18)](https://github.com/HashanOx/Multi-platform-sdk/blob/main/LICENSE)
+
 </div>
 
----
+<img src="assets/section-divider.svg" alt="" width="100%">
 
 ## About me
 
-I'm **Hashan Chamuditha**, a self-taught independent developer interested in understanding how technology and software really work beneath the surface.
+I'm **Hashan Chamuditha**, a self-taught independent developer who likes to understand how software and systems really work — not just how to use them.
 
-I enjoy building practical projects, experimenting with systems and technology, and learning by working through real problems. I prefer hands-on experience and real-world examples over theory alone. Curiosity drives me to investigate how things work, not just how to use them.
+I build practical projects, explore systems and internals, and improve through hands-on experimentation, debugging and iteration. Real-world problems are my favourite way to learn.
 
-## My mindset
+<img src="assets/section-divider.svg" alt="" width="100%">
+
+## Featured project
+
+<div align="center">
+
+<img src="assets/animations/terminal.svg" alt="Animated terminal showing Hashan's focus and npm install @hashanox/sdk" width="620">
+
+</div>
+
+### [@hashanox/sdk](https://www.npmjs.com/package/@hashanox/sdk)
+
+A TypeScript SDK for building **WhatsApp, Telegram and Discord bots** from one shared, type-safe command layer.
+
+- **One unified API** — commands, rich content, buttons, select menus, interactions, actions and adapters across three platforms
+- **Built for production** — sessions, webhook server, broadcast engine, typed persistent models, scheduler and wizard
+- **Tested and documented** — in-memory test harness, record/replay scenarios, fake clock, webhook simulator, CLI scaffolding and full TypeScript types
+- **ESM + CJS + `.d.ts`** — published on npm under MPL-2.0 with CI and trusted release workflows
+
+```bash
+npm install @hashanox/sdk
+```
+
+<div align="center">
+
+[![npm version](https://img.shields.io/npm/v/@hashanox/sdk?style=for-the-badge&logo=npm&label=npm&color=A78BFA&labelColor=0D0D18)](https://www.npmjs.com/package/@hashanox/sdk)
+[![GitHub repo](https://img.shields.io/badge/GitHub-Multi--platform--sdk-A78BFA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HashanOx/Multi-platform-sdk)
+[![CI](https://img.shields.io/github/actions/workflow/status/HashanOx/Multi-platform-sdk/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI&color=22D3EE&labelColor=0D0D18)](https://github.com/HashanOx/Multi-platform-sdk/actions/workflows/ci.yml)
+
+</div>
+
+<img src="assets/private-work.svg" alt="Public repositories are just the surface. The real work lives behind the scenes." width="100%">
+
+Most of my work is private. The public repositories are the part I've chosen to share — the rest stays behind the scenes until it's ready.
+
+<img src="assets/section-divider.svg" alt="" width="100%">
+
+## How I work
 
 <div align="center">
 
@@ -25,15 +68,24 @@ I enjoy building practical projects, experimenting with systems and technology, 
 
 </div>
 
-I believe useful understanding comes from making things, testing assumptions, finding what breaks, and iterating until the result is better.
+Useful understanding comes from making things, testing assumptions, finding what breaks and iterating until the result is better.
 
-## Technical interests
+## Focus & interests
 
 - **Full-stack development** — building complete applications and understanding how their parts fit together.
 - **Systems and internals** — exploring how software behaves beneath its interfaces.
 - **Reverse engineering** — examining systems to understand their structure and operation.
-- **Practical experimentation** — learning through prototypes, debugging, and real-world examples.
+- **Practical experimentation** — learning through prototypes, debugging and real-world examples.
 - **Scalable software** — working toward platforms and services that can grow reliably.
+
+### Currently
+
+- Deepening **advanced development** and **Docker**
+- Building and maintaining **@hashanox/sdk**
+- Exploring systems, internals and reverse engineering
+- Working toward scalable full-stack platforms and services
+
+<img src="assets/section-divider.svg" alt="" width="100%">
 
 ## Technology arsenal
 
@@ -41,65 +93,41 @@ I believe useful understanding comes from making things, testing assumptions, fi
 
 <img src="assets/animations/technology-showcase.svg" alt="JavaScript, TypeScript, HTML, CSS, Python, C++, Bash and Docker" width="100%">
 
-
 </div>
 
 *The showcase scrolls through the toolkit. These are technologies I work with or explore; this is not a claim of equal proficiency in every one.*
 
-## Learning journey
-
-My current focus is **advanced development** and **Docker**.
-
-I'm working toward stronger full-stack engineering skills, a deeper understanding of application architecture, and the ability to build and operate scalable platforms and services. I learn by applying concepts to practical projects and improving through iteration.
-
-## Featured work
-
-Most of my projects are private, so the public repositories only show part of what I build.
-
-<div align="center">
-
-<img src="assets/private-work.svg" alt="Public repositories are just the surface. The real work lives behind the scenes." width="100%">
-
-</div>
-
-I prefer to share projects when there's something useful and presentable to show. Check my public repositories for the work I have chosen to publish.
-
-<!-- Add public project highlights here when ready. Do not add private repository details. -->
-
-## Future objectives
-
-- Become an advanced Full-Stack Developer.
-- Design and build scalable platforms and services.
-- Strengthen software architecture and backend engineering skills.
-- Use Docker confidently in development and deployment workflows.
-- Keep learning by building, experimenting, and improving real projects.
+<img src="assets/section-divider.svg" alt="" width="100%">
 
 ## GitHub activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=HashanOx&show_icons=true&hide_border=true&bg_color=080810&title_color=A78BFA&icon_color=22D3EE&text_color=F4F4F8&rank_icon=github" alt="GitHub profile statistics" width="100%">
+<img src="https://github-readme-stats.vercel.app/api?username=HashanOx&show_icons=true&include_all_commits=true&hide=issues&hide_border=true&bg_color=080810&title_color=A78BFA&icon_color=22D3EE&text_color=F4F4F8&rank_icon=github" alt="GitHub profile statistics" width="640">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HashanOx&layout=compact&hide_border=true&bg_color=080810&title_color=A78BFA&text_color=F4F4F8" alt="Most used languages" width="100%">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HashanOx&layout=compact&langs_count=6&hide_border=true&bg_color=080810&title_color=A78BFA&text_color=F4F4F8" alt="Most used languages" width="640">
 
-<img src="https://streak-stats.demolab.com?user=HashanOx&hide_border=true&background=080810&ring=A78BFA&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=F4F4F8&dates=A1A1B5&currStreakNum=F4F4F8&sideNums=F4F4F8" alt="GitHub contribution streak" width="100%">
+<img src="https://streak-stats.demolab.com?user=HashanOx&hide_border=true&background=080810&ring=A78BFA&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=F4F4F8&dates=A1A1B5&currStreakNum=F4F4F8&sideNums=F4F4F8" alt="GitHub contribution streak" width="640">
 
 <img src="https://raw.githubusercontent.com/HashanOx/HashanOx/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%">
 
 </div>
 
+<img src="assets/section-divider.svg" alt="" width="100%">
+
 ## Connect
 
-I'm open to thoughtful conversations about software, development, systems, and practical experimentation.
+I'm open to thoughtful conversations about software, development, systems and practical experimentation.
 
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-080810?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HashanOx)
+[![npm](https://img.shields.io/badge/npm-080810?style=for-the-badge&logo=npm&logoColor=CB3837)](https://www.npmjs.com/package/@hashanox/sdk)
 [![Email](https://img.shields.io/badge/Email-080810?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:hashanchamuditha74@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-080810?style=for-the-badge&logo=whatsapp&logoColor=25D366)](https://wa.me/94761812851)
 
 <img src="assets/footer.svg" alt="Built through curiosity. Improved through experience." width="100%">
 
 **Built through curiosity. Improved through experience.**
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
 </div>

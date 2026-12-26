@@ -3,12 +3,13 @@
     "name": "Hashan Chamuditha",
     "shortName": "Hashan",
     "title": "Full-Stack Developer",
-    "tagline": "Independent developer \u2022 Self-taught \u2022 Learn by doing",
-    "githubUsername": "YOUR_GITHUB_USERNAME"
+    "tagline": "Independent developer • TypeScript • Multi-platform bots",
+    "githubUsername": "HashanOx",
+    "heroTagline": "Independent developer · TypeScript · Multi-platform bots · Learn by doing"
   },
   "contact": {
-    "email": "YOUR_EMAIL",
-    "whatsapp": "YOUR_WHATSAPP_NUMBER"
+    "email": "hashanchamuditha74@gmail.com",
+    "whatsapp": "94761812851"
   },
   "theme": {
     "background": "#080810",
@@ -40,7 +41,14 @@
     "Docker"
   ],
   "projects": {
-    "public": [],
+    "public": [
+      {
+        "name": "@hashanox/sdk",
+        "description": "Multi-platform TypeScript SDK for WhatsApp, Telegram and Discord bots.",
+        "npm": "https://www.npmjs.com/package/@hashanox/sdk",
+        "github": "https://github.com/HashanOx/Multi-platform-sdk"
+      }
+    ],
     "privateWorkMessage": "Public repositories are just the surface. The real work lives behind the scenes."
   },
   "statistics": {
