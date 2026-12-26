@@ -12,6 +12,8 @@ const root = path.resolve(__dirname, "..");
 const configPath = path.join(root, "config", "profile-config.json");
 const bannerPath = path.join(root, "assets", "banner.svg");
 const showcasePath = path.join(root, "assets", "animations", "technology-showcase.svg");
+const terminalPath = path.join(root, "assets", "animations", "terminal.svg");
+const focusPath = path.join(root, "assets", "animations", "focus-grid.svg");
 
 function fail(message) {
   console.error(`[asset-generator] ${message}`);
@@ -21,7 +23,7 @@ if (!fs.existsSync(configPath)) fail("Missing config/profile-config.json");
 let config;
 try { config = JSON.parse(fs.readFileSync(configPath, "utf8")); }
 catch (error) { fail(`Could not parse profile-config.json: ${error.message}`); }
-for (const file of [bannerPath, showcasePath]) {
+for (const file of [bannerPath, showcasePath, terminalPath, focusPath]) {
   if (!fs.existsSync(file)) fail(`Missing animated asset: ${path.relative(root, file)}`);
 }
 const xml = (value) => String(value ?? "").replace(/[<>&"']/g, (c) => ({
@@ -31,6 +33,8 @@ const profile = config.profile || {};
 const theme = config.theme || {};
 let banner = fs.readFileSync(bannerPath, "utf8");
 let showcase = fs.readFileSync(showcasePath, "utf8");
+let terminal = fs.readFileSync(terminalPath, "utf8");
+let focus = fs.readFileSync(focusPath, "utf8");
 
 banner = banner
   .replace("HASHAN CHAMUDITHA", xml(profile.name || "Your Name"))
@@ -46,6 +50,8 @@ for (const [from, to] of replacements) {
     const escaped = from.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
     banner = banner.replace(new RegExp(escaped, "g"), xml(to));
     showcase = showcase.replace(new RegExp(escaped, "g"), xml(to));
+    terminal = terminal.replace(new RegExp(escaped, "g"), xml(to));
+    focus = focus.replace(new RegExp(escaped, "g"), xml(to));
   }
 }
 const defaults = ["JavaScript", "TypeScript", "HTML", "CSS", "Python", "C++", "Bash", "Docker"];
@@ -58,4 +64,6 @@ for (let i = 0; i < defaults.length; i++) {
 }
 fs.writeFileSync(bannerPath, banner);
 fs.writeFileSync(showcasePath, showcase);
+fs.writeFileSync(terminalPath, terminal);
+fs.writeFileSync(focusPath, focus);
 console.log("Updated profile text, theme, and technology labels while preserving SVG animations.");

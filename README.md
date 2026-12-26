@@ -80,10 +80,13 @@ Useful understanding comes from making things, testing assumptions, finding what
 
 ### Currently
 
-- Deepening **advanced development** and **Docker**
-- Building and maintaining **@hashanox/sdk**
-- Exploring systems, internals and reverse engineering
-- Working toward scalable full-stack platforms and services
+<div align="center">
+
+<img src="assets/animations/focus-grid.svg" alt="Animated focus cards: build @hashanox/sdk, learn advanced development and Docker, explore systems and reverse engineering" width="100%">
+
+</div>
+
+Building **@hashanox/sdk** while going deeper into **advanced development**, **Docker** and **systems internals**.
 
 <img src="assets/section-divider.svg" alt="" width="100%">
 
