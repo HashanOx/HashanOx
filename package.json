@@ -4,7 +4,9 @@
   "private": true,
   "description": "Configurable GitHub profile README package for Hashan Chamuditha",
   "scripts": {
-    "generate": "node scripts/generate-assets.js"
+    "generate": "node scripts/generate-assets.js",
+    "dashboard": "node scripts/generate-live-dashboard.js",
+    "build": "npm run generate && npm run dashboard"
   },
   "engines": {
     "node": ">=18"

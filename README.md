@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Hashan Chamuditha — Full-Stack Developer" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner.svg">
+  <img src="assets/banner-light.svg" alt="Hashan Chamuditha — Full-Stack Developer" width="100%">
+</picture>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=700&lines=Full-Stack+Developer;TypeScript+%7C+Node.js+%7C+Multi-platform+bots;Maintaining+%40hashanox%2Fsdk;Learn+by+building.+Improve+through+iteration." alt="Animated introduction" width="100%">
 
@@ -34,6 +37,12 @@ I build practical projects, explore systems and internals, and improve through h
 ### [@hashanox/sdk](https://www.npmjs.com/package/@hashanox/sdk)
 
 A TypeScript SDK for building **WhatsApp, Telegram and Discord bots** from one shared, type-safe command layer.
+
+<div align="center">
+
+<img src="assets/animations/orbit-sdk.svg" alt="Animated @hashanox/sdk orbit connecting TypeScript, Node.js and npm with WhatsApp, Telegram and Discord" width="100%">
+
+</div>
 
 - **One unified API** — commands, rich content, buttons, select menus, interactions, actions and adapters across three platforms
 - **Built for production** — sessions, webhook server, broadcast engine, typed persistent models, scheduler and wizard
@@ -102,17 +111,22 @@ Building **@hashanox/sdk** while going deeper into **advanced development**, **D
 
 <img src="assets/section-divider.svg" alt="" width="100%">
 
-## GitHub activity
+## Live telemetry
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=HashanOx&show_icons=true&include_all_commits=true&hide=issues&hide_border=true&bg_color=080810&title_color=A78BFA&icon_color=22D3EE&text_color=F4F4F8&rank_icon=github" alt="GitHub profile statistics" width="640">
+<img src="assets/generated/activity.svg" alt="Live HashanOx dashboard showing contributions, streak, public repositories, npm releases and language spectrum" width="100%">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HashanOx&layout=compact&langs_count=6&hide_border=true&bg_color=080810&title_color=A78BFA&text_color=F4F4F8" alt="Most used languages" width="640">
+</div>
 
-<img src="https://streak-stats.demolab.com?user=HashanOx&hide_border=true&background=080810&ring=A78BFA&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=F4F4F8&dates=A1A1B5&currStreakNum=F4F4F8&sideNums=F4F4F8" alt="GitHub contribution streak" width="640">
+A self-generated dashboard built by [`scripts/generate-live-dashboard.js`](scripts/generate-live-dashboard.js) from real GitHub and npm data — contributions, streak, repositories, releases and language spectrum, animated into a single custom SVG. It refreshes automatically through GitHub Actions, so the data, layout and motion all live in this repository instead of a third-party card service.
 
-<img src="https://raw.githubusercontent.com/HashanOx/HashanOx/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%">
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HashanOx/HashanOx/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/HashanOx/HashanOx/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake" width="100%">
+</picture>
 
 </div>
 
