@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
 <title id="title">Live HashanOx profile telemetry</title>
-<desc id="desc">Self-generated dashboard showing 159 GitHub contributions in the last 30 days, a 6 day streak, 3 public repositories, 3 npm releases of @hashanox/sdk at version 2.2.1, and language breakdown led by TypeScript.</desc>
+<desc id="desc">Self-generated dashboard showing 160 GitHub contributions in the last 30 days, a 7 day streak, 4 public repositories, 4 npm releases of @hashanox/sdk at version 2.2.3, and language breakdown led by TypeScript.</desc>
 <defs>
  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080810"/><stop offset=".55" stop-color="#101024"/><stop offset="1" stop-color="#07151C"/></linearGradient>
  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#A78BFA"/><stop offset=".5" stop-color="#E879F9"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
@@ -28,9 +28,9 @@
   <g transform="translate(648 27)">
    <rect width="262" height="38" rx="19" fill="#11111D" stroke="#A78BFA" stroke-opacity=".5"/>
    <circle cx="20" cy="19" r="3" fill="#A78BFA"><animate attributeName="opacity" values=".35;1;.35" dur="2.6s" repeatCount="indefinite"/></circle>
-   <text x="34" y="23" fill="#F4F4F8" font-family="monospace" font-size="11.5">npm i @hashanox/sdk <tspan fill="#22D3EE">v2.2.1</tspan></text>
+   <text x="34" y="23" fill="#F4F4F8" font-family="monospace" font-size="11.5">npm i @hashanox/sdk <tspan fill="#22D3EE">v2.2.3</tspan></text>
   </g>
-  <text x="1152" y="43" text-anchor="end" fill="#F4F4F8" font-family="monospace" font-size="9.5" letter-spacing=".6">UPDATED 27 DEC 2026 · 04:03 UTC</text>
+  <text x="1152" y="43" text-anchor="end" fill="#F4F4F8" font-family="monospace" font-size="9.5" letter-spacing=".6">UPDATED 28 DEC 2026 · 04:15 UTC</text>
   <text x="1152" y="61" text-anchor="end" fill="#A1A1B5" font-family="monospace" font-size="8" letter-spacing="1">HASHANOX / AUTO-SYNCED</text>
   <line x1="48" y1="86" x2="1152" y2="86" stroke="#39314F" stroke-opacity=".65"/>
   <rect x="48" y="85" width="120" height="2" rx="1" fill="url(#accent)"><animate attributeName="x" values="48;1032;48" dur="10s" repeatCount="indefinite"/></rect>
@@ -44,7 +44,7 @@
    <animate attributeName="opacity" values=".45;1;.45" dur="2.8s" repeatCount="indefinite"/>
   </rect>
   <text x="62" y="140" fill="#A1A1B5" font-family="monospace" font-size="8" letter-spacing="1">CONTRIBUTIONS</text>
-  <text x="62" y="178" fill="#F4F4F8" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700">159</text>
+  <text x="62" y="178" fill="#F4F4F8" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700">160</text>
   <text x="62" y="199" fill="#A1A1B5" font-family="monospace" font-size="7.5" letter-spacing=".6">LAST 30 DAYS</text>
   <circle cx="150" cy="124" r="2.5" fill="#A78BFA">
    <animate attributeName="opacity" values=".2;1;.2" dur="2.2s" repeatCount="indefinite"/>
@@ -56,7 +56,7 @@
    <animate attributeName="opacity" values=".45;1;.45" dur="3.3s" repeatCount="indefinite"/>
   </rect>
   <text x="194" y="140" fill="#A1A1B5" font-family="monospace" font-size="8" letter-spacing="1">DAY STREAK</text>
-  <text x="194" y="178" fill="#F4F4F8" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700">6</text>
+  <text x="194" y="178" fill="#F4F4F8" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700">7</text>
   <text x="194" y="199" fill="#A1A1B5" font-family="monospace" font-size="7.5" letter-spacing=".6">CURRENT RUN</text>
   <circle cx="282" cy="124" r="2.5" fill="#22D3EE">
    <animate attributeName="opacity" values=".2;1;.2" dur="2.6s" repeatCount="indefinite"/>
@@ -68,7 +68,7 @@
    <animate attributeName="opacity" values=".45;1;.45" dur="3.8s" repeatCount="indefinite"/>
   </rect>
   <text x="62" y="262" fill="#A1A1B5" font-family="monospace" font-size="8" letter-spacing="1">PUBLIC REPOS</text>
-  <text x="62" y="300" fill="#F4F4F8" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700">3</text>
+  <text x="62" y="300" fill="#F4F4F8" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700">4</text>
   <text x="62" y="321" fill="#A1A1B5" font-family="monospace" font-size="7.5" letter-spacing=".6">GITHUB</text>
   <circle cx="150" cy="246" r="2.5" fill="#22D3EE">
    <animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/>
@@ -80,7 +80,7 @@
    <animate attributeName="opacity" values=".45;1;.45" dur="4.3s" repeatCount="indefinite"/>
   </rect>
   <text x="194" y="262" fill="#A1A1B5" font-family="monospace" font-size="8" letter-spacing="1">NPM RELEASES</text>
-  <text x="194" y="300" fill="#F4F4F8" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700">3</text>
+  <text x="194" y="300" fill="#F4F4F8" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700">4</text>
   <text x="194" y="321" fill="#A1A1B5" font-family="monospace" font-size="7.5" letter-spacing=".6">@hashanox/sdk</text>
   <circle cx="282" cy="246" r="2.5" fill="#A78BFA">
    <animate attributeName="opacity" values=".2;1;.2" dur="3.4000000000000004s" repeatCount="indefinite"/>
@@ -95,113 +95,113 @@
   <g transform="translate(742 118)">
    <rect width="114" height="24" rx="12" fill="#11111D" stroke="#22D3EE" stroke-opacity=".4"/>
    <circle cx="13" cy="12" r="2.5" fill="#22D3EE"><animate attributeName="opacity" values=".3;1;.3" dur="2s" repeatCount="indefinite"/></circle>
-   <text x="23" y="15.5" fill="#F4F4F8" font-family="monospace" font-size="8.5" letter-spacing=".5">30D TOTAL 159</text>
+   <text x="23" y="15.5" fill="#F4F4F8" font-family="monospace" font-size="8.5" letter-spacing=".5">30D TOTAL 160</text>
   </g>
   <line x1="334" y1="298" x2="850" y2="298" stroke="#2A2642"/>
   <line x1="334" y1="236" x2="850" y2="236" stroke="#2A2642" stroke-opacity=".55" stroke-dasharray="3 6"/>
   <line x1="334" y1="174" x2="850" y2="174" stroke="#2A2642" stroke-opacity=".55" stroke-dasharray="3 6"/>
-  <polyline points="340.0,246.0 357.6,174.0 375.2,257.0 392.8,288.0 410.4,282.0 428.0,293.0 445.6,282.0 463.2,272.0 480.8,277.0 498.4,251.0 516.0,262.0 533.6,246.0 551.2,282.0 568.8,226.0 586.4,272.0 604.0,296.0 621.6,296.0 639.2,296.0 656.8,267.0 674.4,296.0 692.0,288.0 709.6,296.0 727.2,296.0 744.8,296.0 762.4,257.0 780.0,251.0 797.6,262.0 815.2,277.0 832.8,246.0 850.4,272.0" fill="none" stroke="url(#accent)" stroke-width="1.3" stroke-opacity=".5" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="340.0,174.0 357.6,257.0 375.2,288.0 392.8,282.0 410.4,293.0 428.0,282.0 445.6,272.0 463.2,277.0 480.8,251.0 498.4,262.0 516.0,246.0 533.6,282.0 551.2,226.0 568.8,272.0 586.4,296.0 604.0,296.0 621.6,296.0 639.2,267.0 656.8,296.0 674.4,288.0 692.0,296.0 709.6,296.0 727.2,296.0 744.8,257.0 762.4,251.0 780.0,262.0 797.6,277.0 815.2,246.0 832.8,226.0 850.4,288.0" fill="none" stroke="url(#accent)" stroke-width="1.3" stroke-opacity=".5" stroke-linecap="round" stroke-linejoin="round"/>
 
-  <g><title>2026-11-28: 10 contributions</title><rect x="334.0" y="246" width="12" height="52" rx="2.5" fill="url(#bar)">
-   <animate attributeName="height" values="52;47;52" begin="0.00s" dur="3.60s" repeatCount="indefinite"/>
-   <animate attributeName="y" values="246;251;246" begin="0.00s" dur="3.60s" repeatCount="indefinite"/>
+  <g><title>2026-11-29: 24 contributions</title><rect x="334.0" y="174" width="12" height="124" rx="2.5" fill="url(#peak)">
+   <animate attributeName="height" values="124;112;124" begin="0.00s" dur="3.60s" repeatCount="indefinite"/>
+   <animate attributeName="y" values="174;186;174" begin="0.00s" dur="3.60s" repeatCount="indefinite"/>
+  </rect><circle cx="340.0" cy="168" r="3" fill="#22D3EE"><animate attributeName="opacity" values=".25;1;.25" dur="2.2s" repeatCount="indefinite"/><animate attributeName="r" values="2;4;2" dur="2.2s" repeatCount="indefinite"/></circle></g>
+  <g><title>2026-11-30: 8 contributions</title><rect x="351.6" y="257" width="12" height="41" rx="2.5" fill="url(#bar)">
+   <animate attributeName="height" values="41;37;41" begin="0.09s" dur="3.95s" repeatCount="indefinite"/>
+   <animate attributeName="y" values="257;261;257" begin="0.09s" dur="3.95s" repeatCount="indefinite"/>
   </rect></g>
-  <g><title>2026-11-29: 24 contributions</title><rect x="351.6" y="174" width="12" height="124" rx="2.5" fill="url(#peak)">
-   <animate attributeName="height" values="124;112;124" begin="0.09s" dur="3.95s" repeatCount="indefinite"/>
-   <animate attributeName="y" values="174;186;174" begin="0.09s" dur="3.95s" repeatCount="indefinite"/>
-  </rect><circle cx="357.6" cy="168" r="3" fill="#22D3EE"><animate attributeName="opacity" values=".25;1;.25" dur="2.2s" repeatCount="indefinite"/><animate attributeName="r" values="2;4;2" dur="2.2s" repeatCount="indefinite"/></circle></g>
-  <g><title>2026-11-30: 8 contributions</title><rect x="369.2" y="257" width="12" height="41" rx="2.5" fill="url(#bar)">
-   <animate attributeName="height" values="41;37;41" begin="0.18s" dur="4.30s" repeatCount="indefinite"/>
-   <animate attributeName="y" values="257;261;257" begin="0.18s" dur="4.30s" repeatCount="indefinite"/>
+  <g><title>2026-12-01: 2 contributions</title><rect x="369.2" y="288" width="12" height="10" rx="2.5" fill="url(#bar)">
+   <animate attributeName="height" values="10;9;10" begin="0.18s" dur="4.30s" repeatCount="indefinite"/>
+   <animate attributeName="y" values="288;289;288" begin="0.18s" dur="4.30s" repeatCount="indefinite"/>
   </rect></g>
-  <g><title>2026-12-01: 2 contributions</title><rect x="386.8" y="288" width="12" height="10" rx="2.5" fill="url(#bar)">
-   <animate attributeName="height" values="10;9;10" begin="0.27s" dur="4.65s" repeatCount="indefinite"/>
-   <animate attributeName="y" values="288;289;288" begin="0.27s" dur="4.65s" repeatCount="indefinite"/>
+  <g><title>2026-12-02: 3 contributions</title><rect x="386.8" y="282" width="12" height="16" rx="2.5" fill="url(#bar)">
+   <animate attributeName="height" values="16;14;16" begin="0.27s" dur="4.65s" repeatCount="indefinite"/>
+   <animate attributeName="y" values="282;284;282" begin="0.27s" dur="4.65s" repeatCount="indefinite"/>
   </rect></g>
-  <g><title>2026-12-02: 3 contributions</title><rect x="404.4" y="282" width="12" height="16" rx="2.5" fill="url(#bar)">
-   <animate attributeName="height" values="16;14;16" begin="0.36s" dur="5.00s" repeatCount="indefinite"/>
-   <animate attributeName="y" values="282;284;282" begin="0.36s" dur="5.00s" repeatCount="indefinite"/>
+  <g><title>2026-12-03: 1 contribution</title><rect x="404.4" y="293" width="12" height="5" rx="2.5" fill="url(#bar)">
+   <animate attributeName="height" values="5;5;5" begin="0.36s" dur="5.00s" repeatCount="indefinite"/>
+   <animate attributeName="y" values="293;293;293" begin="0.36s" dur="5.00s" repeatCount="indefinite"/>
   </rect></g>
-  <g><title>2026-12-03: 1 contribution</title><rect x="422.0" y="293" width="12" height="5" rx="2.5" fill="url(#bar)">
-   <animate attributeName="height" values="5;5;5" begin="0.45s" dur="5.35s" repeatCount="indefinite"/>
-   <animate attributeName="y" values="293;293;293" begin="0.45s" dur="5.35s" repeatCount="indefinite"/>
+  <g><title>2026-12-04: 3 contributions</title><rect x="422.0" y="282" width="12" height="16" rx="2.5" fill="url(#bar)">
+   <animate attributeName="height" values="16;14;16" begin="0.45s" dur="5.35s" repeatCount="indefinite"/>
+   <animate attributeName="y" values="282;284;282" begin="0.45s" dur="5.35s" repeatCount="indefinite"/>
   </rect></g>
-  <g><title>2026-12-04: 3 contributions</title><rect x="439.6" y="282" width="12" height="16" rx="2.5" fill="url(#bar)">
-   <animate attributeName="height" values="16;14;16" begin="0.54s" dur="3.60s" repeatCount="indefinite"/>
-   <animate attributeName="y" values="282;284;282" begin="0.54s" dur="3.60s" repeatCount="indefinite"/>
+  <g><title>2026-12-05: 5 contributions</title><rect x="439.6" y="272" width="12" height="26" rx="2.5" fill="url(#bar)">
+   <animate attributeName="height" values="26;23;26" begin="0.54s" dur="3.60s" repeatCount="indefinite"/>
+   <animate attributeName="y" values="272;275;272" begin="0.54s" dur="3.60s" repeatCount="indefinite"/>
   </rect></g>
-  <g><title>2026-12-05: 5 contributions</title><rect x="457.2" y="272" width="12" height="26" rx="2.5" fill="url(#bar)">
-   <animate attributeName="height" values="26;23;26" begin="0.63s" dur="3.95s" repeatCount="indefinite"/>
-   <animate attributeName="y" values="272;275;272" begin="0.63s" dur="3.95s" repeatCount="indefinite"/>
+  <g><title>2026-12-06: 4 contributions</title><rect x="457.2" y="277" width="12" height="21" rx="2.5" fill="url(#bar)">
+   <animate attributeName="height" values="21;19;21" begin="0.63s" dur="3.95s" repeatCount="indefinite"/>
+   <animate attributeName="y" values="277;279;277" begin="0.63s" dur="3.95s" repeatCount="indefinite"/>
   </rect></g>
-  <g><title>2026-12-06: 4 contributions</title><rect x="474.8" y="277" width="12" height="21" rx="2.5" fill="url(#bar)">
-   <animate attributeName="height" values="21;19;21" begin="0.72s" dur="4.30s" repeatCount="indefinite"/>
-   <animate attributeName="y" values="277;279;277" begin="0.72s" dur="4.30s" repeatCount="indefinite"/>
+  <g><title>2026-12-07: 9 contributions</title><rect x="474.8" y="251" width="12" height="47" rx="2.5" fill="url(#bar)">
+   <animate attributeName="height" values="47;42;47" begin="0.72s" dur="4.30s" repeatCount="indefinite"/>
+   <animate attributeName="y" values="251;256;251" begin="0.72s" dur="4.30s" repeatCount="indefinite"/>
   </rect></g>
-  <g><title>2026-12-07: 9 contributions</title><rect x="492.4" y="251" width="12" height="47" rx="2.5" fill="url(#bar)">
-   <animate attributeName="height" values="47;42;47" begin="0.81s" dur="4.65s" repeatCount="indefinite"/>
-   <animate attributeName="y" values="251;256;251" begin="0.81s" dur="4.65s" repeatCount="indefinite"/>
+  <g><title>2026-12-08: 7 contributions</title><rect x="492.4" y="262" width="12" height="36" rx="2.5" fill="url(#bar)">
+   <animate attributeName="height" values="36;32;36" begin="0.81s" dur="4.65s" repeatCount="indefinite"/>
+   <animate attributeName="y" values="262;266;262" begin="0.81s" dur="4.65s" repeatCount="indefinite"/>
   </rect></g>
-  <g><title>2026-12-08: 7 contributions</title><rect x="510.0" y="262" width="12" height="36" rx="2.5" fill="url(#bar)">
-   <animate attributeName="height" values="36;32;36" begin="0.90s" dur="5.00s" repeatCount="indefinite"/>
-   <animate attributeName="y" values="262;266;262" begin="0.90s" dur="5.00s" repeatCount="indefinite"/>
+  <g><title>2026-12-09: 10 contributions</title><rect x="510.0" y="246" width="12" height="52" rx="2.5" fill="url(#bar)">
+   <animate attributeName="height" values="52;47;52" begin="0.90s" dur="5.00s" repeatCount="indefinite"/>
+   <animate attributeName="y" values="246;251;246" begin="0.90s" dur="5.00s" repeatCount="indefinite"/>
   </rect></g>
-  <g><title>2026-12-09: 10 contributions</title><rect x="527.6" y="246" width="12" height="52" rx="2.5" fill="url(#bar)">
-   <animate attributeName="height" values="52;47;52" begin="0.99s" dur="5.35s" repeatCount="indefinite"/>
-   <animate attributeName="y" values="246;251;246" begin="0.99s" dur="5.35s" repeatCount="indefinite"/>
+  <g><title>2026-12-10: 3 contributions</title><rect x="527.6" y="282" width="12" height="16" rx="2.5" fill="url(#bar)">
+   <animate attributeName="height" values="16;14;16" begin="0.99s" dur="5.35s" repeatCount="indefinite"/>
+   <animate attributeName="y" values="282;284;282" begin="0.99s" dur="5.35s" repeatCount="indefinite"/>
   </rect></g>
-  <g><title>2026-12-10: 3 contributions</title><rect x="545.2" y="282" width="12" height="16" rx="2.5" fill="url(#bar)">
-   <animate attributeName="height" values="16;14;16" begin="1.08s" dur="3.60s" repeatCount="indefinite"/>
-   <animate attributeName="y" values="282;284;282" begin="1.08s" dur="3.60s" repeatCount="indefinite"/>
+  <g><title>2026-12-11: 14 contributions</title><rect x="545.2" y="226" width="12" height="72" rx="2.5" fill="url(#bar)">
+   <animate attributeName="height" values="72;65;72" begin="1.08s" dur="3.60s" repeatCount="indefinite"/>
+   <animate attributeName="y" values="226;233;226" begin="1.08s" dur="3.60s" repeatCount="indefinite"/>
   </rect></g>
-  <g><title>2026-12-11: 14 contributions</title><rect x="562.8" y="226" width="12" height="72" rx="2.5" fill="url(#bar)">
-   <animate attributeName="height" values="72;65;72" begin="1.17s" dur="3.95s" repeatCount="indefinite"/>
-   <animate attributeName="y" values="226;233;226" begin="1.17s" dur="3.95s" repeatCount="indefinite"/>
+  <g><title>2026-12-12: 5 contributions</title><rect x="562.8" y="272" width="12" height="26" rx="2.5" fill="url(#bar)">
+   <animate attributeName="height" values="26;23;26" begin="1.17s" dur="3.95s" repeatCount="indefinite"/>
+   <animate attributeName="y" values="272;275;272" begin="1.17s" dur="3.95s" repeatCount="indefinite"/>
   </rect></g>
-  <g><title>2026-12-12: 5 contributions</title><rect x="580.4" y="272" width="12" height="26" rx="2.5" fill="url(#bar)">
-   <animate attributeName="height" values="26;23;26" begin="1.26s" dur="4.30s" repeatCount="indefinite"/>
-   <animate attributeName="y" values="272;275;272" begin="1.26s" dur="4.30s" repeatCount="indefinite"/>
+  <g><title>2026-12-13: 0 contributions</title><rect x="580.4" y="296" width="12" height="2" rx="2" fill="#39314F" opacity=".55"/></g>
+  <g><title>2026-12-14: 0 contributions</title><rect x="598.0" y="296" width="12" height="2" rx="2" fill="#39314F" opacity=".55"/></g>
+  <g><title>2026-12-15: 0 contributions</title><rect x="615.6" y="296" width="12" height="2" rx="2" fill="#39314F" opacity=".55"/></g>
+  <g><title>2026-12-16: 6 contributions</title><rect x="633.2" y="267" width="12" height="31" rx="2.5" fill="url(#bar)">
+   <animate attributeName="height" values="31;28;31" begin="1.53s" dur="5.35s" repeatCount="indefinite"/>
+   <animate attributeName="y" values="267;270;267" begin="1.53s" dur="5.35s" repeatCount="indefinite"/>
   </rect></g>
-  <g><title>2026-12-13: 0 contributions</title><rect x="598.0" y="296" width="12" height="2" rx="2" fill="#39314F" opacity=".55"/></g>
-  <g><title>2026-12-14: 0 contributions</title><rect x="615.6" y="296" width="12" height="2" rx="2" fill="#39314F" opacity=".55"/></g>
-  <g><title>2026-12-15: 0 contributions</title><rect x="633.2" y="296" width="12" height="2" rx="2" fill="#39314F" opacity=".55"/></g>
-  <g><title>2026-12-16: 6 contributions</title><rect x="650.8" y="267" width="12" height="31" rx="2.5" fill="url(#bar)">
-   <animate attributeName="height" values="31;28;31" begin="1.62s" dur="3.60s" repeatCount="indefinite"/>
-   <animate attributeName="y" values="267;270;267" begin="1.62s" dur="3.60s" repeatCount="indefinite"/>
+  <g><title>2026-12-17: 0 contributions</title><rect x="650.8" y="296" width="12" height="2" rx="2" fill="#39314F" opacity=".55"/></g>
+  <g><title>2026-12-18: 2 contributions</title><rect x="668.4" y="288" width="12" height="10" rx="2.5" fill="url(#bar)">
+   <animate attributeName="height" values="10;9;10" begin="1.71s" dur="3.95s" repeatCount="indefinite"/>
+   <animate attributeName="y" values="288;289;288" begin="1.71s" dur="3.95s" repeatCount="indefinite"/>
   </rect></g>
-  <g><title>2026-12-17: 0 contributions</title><rect x="668.4" y="296" width="12" height="2" rx="2" fill="#39314F" opacity=".55"/></g>
-  <g><title>2026-12-18: 2 contributions</title><rect x="686.0" y="288" width="12" height="10" rx="2.5" fill="url(#bar)">
-   <animate attributeName="height" values="10;9;10" begin="1.80s" dur="4.30s" repeatCount="indefinite"/>
-   <animate attributeName="y" values="288;289;288" begin="1.80s" dur="4.30s" repeatCount="indefinite"/>
+  <g><title>2026-12-19: 0 contributions</title><rect x="686.0" y="296" width="12" height="2" rx="2" fill="#39314F" opacity=".55"/></g>
+  <g><title>2026-12-20: 0 contributions</title><rect x="703.6" y="296" width="12" height="2" rx="2" fill="#39314F" opacity=".55"/></g>
+  <g><title>2026-12-21: 0 contributions</title><rect x="721.2" y="296" width="12" height="2" rx="2" fill="#39314F" opacity=".55"/></g>
+  <g><title>2026-12-22: 8 contributions</title><rect x="738.8" y="257" width="12" height="41" rx="2.5" fill="url(#bar)">
+   <animate attributeName="height" values="41;37;41" begin="2.07s" dur="5.35s" repeatCount="indefinite"/>
+   <animate attributeName="y" values="257;261;257" begin="2.07s" dur="5.35s" repeatCount="indefinite"/>
   </rect></g>
-  <g><title>2026-12-19: 0 contributions</title><rect x="703.6" y="296" width="12" height="2" rx="2" fill="#39314F" opacity=".55"/></g>
-  <g><title>2026-12-20: 0 contributions</title><rect x="721.2" y="296" width="12" height="2" rx="2" fill="#39314F" opacity=".55"/></g>
-  <g><title>2026-12-21: 0 contributions</title><rect x="738.8" y="296" width="12" height="2" rx="2" fill="#39314F" opacity=".55"/></g>
-  <g><title>2026-12-22: 8 contributions</title><rect x="756.4" y="257" width="12" height="41" rx="2.5" fill="url(#bar)">
-   <animate attributeName="height" values="41;37;41" begin="2.16s" dur="3.60s" repeatCount="indefinite"/>
-   <animate attributeName="y" values="257;261;257" begin="2.16s" dur="3.60s" repeatCount="indefinite"/>
+  <g><title>2026-12-23: 9 contributions</title><rect x="756.4" y="251" width="12" height="47" rx="2.5" fill="url(#bar)">
+   <animate attributeName="height" values="47;42;47" begin="2.16s" dur="3.60s" repeatCount="indefinite"/>
+   <animate attributeName="y" values="251;256;251" begin="2.16s" dur="3.60s" repeatCount="indefinite"/>
   </rect></g>
-  <g><title>2026-12-23: 9 contributions</title><rect x="774.0" y="251" width="12" height="47" rx="2.5" fill="url(#bar)">
-   <animate attributeName="height" values="47;42;47" begin="2.25s" dur="3.95s" repeatCount="indefinite"/>
-   <animate attributeName="y" values="251;256;251" begin="2.25s" dur="3.95s" repeatCount="indefinite"/>
+  <g><title>2026-12-24: 7 contributions</title><rect x="774.0" y="262" width="12" height="36" rx="2.5" fill="url(#bar)">
+   <animate attributeName="height" values="36;32;36" begin="2.25s" dur="3.95s" repeatCount="indefinite"/>
+   <animate attributeName="y" values="262;266;262" begin="2.25s" dur="3.95s" repeatCount="indefinite"/>
   </rect></g>
-  <g><title>2026-12-24: 7 contributions</title><rect x="791.6" y="262" width="12" height="36" rx="2.5" fill="url(#bar)">
-   <animate attributeName="height" values="36;32;36" begin="2.34s" dur="4.30s" repeatCount="indefinite"/>
-   <animate attributeName="y" values="262;266;262" begin="2.34s" dur="4.30s" repeatCount="indefinite"/>
+  <g><title>2026-12-25: 4 contributions</title><rect x="791.6" y="277" width="12" height="21" rx="2.5" fill="url(#bar)">
+   <animate attributeName="height" values="21;19;21" begin="2.34s" dur="4.30s" repeatCount="indefinite"/>
+   <animate attributeName="y" values="277;279;277" begin="2.34s" dur="4.30s" repeatCount="indefinite"/>
   </rect></g>
-  <g><title>2026-12-25: 4 contributions</title><rect x="809.2" y="277" width="12" height="21" rx="2.5" fill="url(#bar)">
-   <animate attributeName="height" values="21;19;21" begin="2.43s" dur="4.65s" repeatCount="indefinite"/>
-   <animate attributeName="y" values="277;279;277" begin="2.43s" dur="4.65s" repeatCount="indefinite"/>
+  <g><title>2026-12-26: 10 contributions</title><rect x="809.2" y="246" width="12" height="52" rx="2.5" fill="url(#bar)">
+   <animate attributeName="height" values="52;47;52" begin="2.43s" dur="4.65s" repeatCount="indefinite"/>
+   <animate attributeName="y" values="246;251;246" begin="2.43s" dur="4.65s" repeatCount="indefinite"/>
   </rect></g>
-  <g><title>2026-12-26: 10 contributions</title><rect x="826.8" y="246" width="12" height="52" rx="2.5" fill="url(#bar)">
-   <animate attributeName="height" values="52;47;52" begin="2.52s" dur="5.00s" repeatCount="indefinite"/>
-   <animate attributeName="y" values="246;251;246" begin="2.52s" dur="5.00s" repeatCount="indefinite"/>
+  <g><title>2026-12-27: 14 contributions</title><rect x="826.8" y="226" width="12" height="72" rx="2.5" fill="url(#bar)">
+   <animate attributeName="height" values="72;65;72" begin="2.52s" dur="5.00s" repeatCount="indefinite"/>
+   <animate attributeName="y" values="226;233;226" begin="2.52s" dur="5.00s" repeatCount="indefinite"/>
   </rect></g>
-  <g><title>2026-12-27: 5 contributions</title><rect x="844.4" y="272" width="12" height="26" rx="2.5" fill="url(#bar)">
-   <animate attributeName="height" values="26;23;26" begin="2.61s" dur="5.35s" repeatCount="indefinite"/>
-   <animate attributeName="y" values="272;275;272" begin="2.61s" dur="5.35s" repeatCount="indefinite"/>
+  <g><title>2026-12-28: 2 contributions</title><rect x="844.4" y="288" width="12" height="10" rx="2.5" fill="url(#bar)">
+   <animate attributeName="height" values="10;9;10" begin="2.61s" dur="5.35s" repeatCount="indefinite"/>
+   <animate attributeName="y" values="288;289;288" begin="2.61s" dur="5.35s" repeatCount="indefinite"/>
   </rect></g>
-  <text x="334.0" y="320" text-anchor="start" fill="#A1A1B5" font-family="monospace" font-size="8" letter-spacing=".8">28 NOV</text><text x="604.0" y="320" text-anchor="middle" fill="#A1A1B5" font-family="monospace" font-size="8" letter-spacing=".8">13 DEC</text><text x="856.4" y="320" text-anchor="end" fill="#A1A1B5" font-family="monospace" font-size="8" letter-spacing=".8">27 DEC</text>
+  <text x="334.0" y="320" text-anchor="start" fill="#A1A1B5" font-family="monospace" font-size="8" letter-spacing=".8">29 NOV</text><text x="604.0" y="320" text-anchor="middle" fill="#A1A1B5" font-family="monospace" font-size="8" letter-spacing=".8">14 DEC</text><text x="856.4" y="320" text-anchor="end" fill="#A1A1B5" font-family="monospace" font-size="8" letter-spacing=".8">28 DEC</text>
  </g>
 
  <!-- language spectrum -->
@@ -212,20 +212,20 @@
 
   <g>
    <text x="910" y="180" fill="#F4F4F8" font-family="monospace" font-size="11" font-weight="700">TypeScript</text>
-   <text x="1136" y="180" text-anchor="end" fill="#A78BFA" font-family="monospace" font-size="10">57.7%</text>
+   <text x="1136" y="180" text-anchor="end" fill="#A78BFA" font-family="monospace" font-size="10">57.6%</text>
    <rect x="910" y="189" width="226" height="6" rx="3" fill="#1B1930"/>
-   <rect x="910" y="189" width="131" height="6" rx="3" fill="url(#accent)">
+   <rect x="910" y="189" width="130" height="6" rx="3" fill="url(#accent)">
     <animate attributeName="opacity" values=".78;1;.78" dur="3s" repeatCount="indefinite"/>
-    <animate attributeName="width" values="131;126;131" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="width" values="130;125;130" dur="4s" repeatCount="indefinite"/>
    </rect>
   </g>
   <g>
    <text x="910" y="219" fill="#F4F4F8" font-family="monospace" font-size="11" font-weight="700">JavaScript</text>
-   <text x="1136" y="219" text-anchor="end" fill="#22D3EE" font-family="monospace" font-size="10">41.8%</text>
+   <text x="1136" y="219" text-anchor="end" fill="#22D3EE" font-family="monospace" font-size="10">42.0%</text>
    <rect x="910" y="228" width="226" height="6" rx="3" fill="#1B1930"/>
-   <rect x="910" y="228" width="94" height="6" rx="3" fill="url(#accent)">
+   <rect x="910" y="228" width="95" height="6" rx="3" fill="url(#accent)">
     <animate attributeName="opacity" values=".78;1;.78" dur="3.45s" repeatCount="indefinite"/>
-    <animate attributeName="width" values="94;90;94" dur="4.4s" repeatCount="indefinite"/>
+    <animate attributeName="width" values="95;91;95" dur="4.4s" repeatCount="indefinite"/>
    </rect>
   </g>
   <g>
