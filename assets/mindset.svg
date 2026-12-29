@@ -1,12 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="Animated mindset: Learn by building, understand by experimenting, improve through iteration">
-<defs><linearGradient id="g"><stop stop-color="#A78BFA"/><stop offset="1" stop-color="#22D3EE"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-<rect x="2" y="2" width="1196" height="186" rx="18" fill="#0D0D18" stroke="#39314F"/>
-<rect x="2.75" y="2.75" width="1194.5" height="182.5" rx="17.25" fill="none" stroke="url(#g)" stroke-width="1.5"><animate attributeName="stroke-opacity" values=".12;.6;.12" dur="6s" repeatCount="indefinite"/></rect>
-<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle"><g><circle cx="210" cy="78" r="27" fill="#211B38" stroke="#A78BFA" stroke-width="2"/><text x="210" y="86" fill="#D8B4FE" font-size="24">01</text><text x="210" y="137" fill="#F4F4F8" font-size="23" font-weight="700">LEARN BY BUILDING</text><circle cx="210" cy="78" r="35" fill="none" stroke="#A78BFA" opacity=".6"><animate attributeName="r" values="30;42;30" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values=".6;0;.6" dur="3s" repeatCount="indefinite"/></circle></g>
-<path d="M390 78H475" stroke="url(#g)" stroke-width="2" stroke-dasharray="7 7"><animate attributeName="stroke-dashoffset" values="0;-28" dur="1.5s" repeatCount="indefinite"/></path>
-<circle r="3" fill="#22D3EE"><animateMotion dur="1.7s" repeatCount="indefinite" path="M390 78 L475 78"/></circle>
-<circle r="2.5" fill="#A78BFA" opacity=".8"><animateMotion dur="1.7s" begin=".85s" repeatCount="indefinite" path="M390 78 L475 78"/></circle><g><circle cx="600" cy="78" r="27" fill="#211B38" stroke="#22D3EE" stroke-width="2"/><text x="600" y="86" fill="#67E8F9" font-size="24">02</text><text x="600" y="137" fill="#F4F4F8" font-size="23" font-weight="700">UNDERSTAND BY EXPERIMENTING</text><circle cx="600" cy="78" r="35" fill="none" stroke="#22D3EE" opacity=".6"><animate attributeName="r" values="30;42;30" dur="3s" begin="1s" repeatCount="indefinite"/><animate attributeName="opacity" values=".6;0;.6" dur="3s" begin="1s" repeatCount="indefinite"/></circle></g>
-<path d="M790 78H875" stroke="url(#g)" stroke-width="2" stroke-dasharray="7 7"><animate attributeName="stroke-dashoffset" values="0;-28" dur="1.5s" repeatCount="indefinite"/></path>
-<circle r="3" fill="#A78BFA"><animateMotion dur="1.7s" repeatCount="indefinite" path="M790 78 L875 78"/></circle>
-<circle r="2.5" fill="#22D3EE" opacity=".8"><animateMotion dur="1.7s" begin=".85s" repeatCount="indefinite" path="M790 78 L875 78"/></circle><g><circle cx="1000" cy="78" r="27" fill="#211B38" stroke="#A78BFA" stroke-width="2"/><text x="1000" y="86" fill="#D8B4FE" font-size="24">03</text><text x="1000" y="137" fill="#F4F4F8" font-size="23" font-weight="700">IMPROVE THROUGH ITERATION</text><circle cx="1000" cy="78" r="35" fill="none" stroke="#A78BFA" opacity=".6"><animate attributeName="r" values="30;42;30" dur="3s" begin="2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".6;0;.6" dur="3s" begin="2s" repeatCount="indefinite"/></circle></g><g fill="#A78BFA"><circle cx="340" cy="30" r="2" opacity=".5"><animate attributeName="opacity" values=".15;.9;.15" dur="3.2s" repeatCount="indefinite"/></circle><circle cx="520" cy="158" r="2" fill="#22D3EE" opacity=".4"><animate attributeName="opacity" values=".1;.8;.1" dur="4s" repeatCount="indefinite"/></circle><circle cx="880" cy="30" r="2" fill="#22D3EE" opacity=".4"><animate attributeName="opacity" values=".15;.9;.15" dur="3.6s" repeatCount="indefinite"/></circle><circle cx="1130" cy="150" r="2" opacity=".4"><animate attributeName="opacity" values=".1;.75;.1" dur="4.4s" repeatCount="indefinite"/></circle></g>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="Animated mindset: Learn by building, understand by experimenting, improve through iteration. Signed @hashanox/sdk.">
+ <defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#A78BFA"/><stop offset=".5" stop-color="#E879F9"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <radialGradient id="halo" cx=".5" cy=".5" r=".5"><stop stop-color="#A78BFA" stop-opacity=".2"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></radialGradient>
+  <radialGradient id="halo2" cx=".5" cy=".5" r=".5"><stop stop-color="#22D3EE" stop-opacity=".16"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+  <clipPath id="frame"><rect x="2" y="2" width="1196" height="186" rx="18"/></clipPath>
+ </defs>
+ <rect x="2" y="2" width="1196" height="186" rx="18" fill="#0D0D18" stroke="#39314F"/>
+ <g clip-path="url(#frame)">
+  <circle cx="180" cy="30" r="125" fill="url(#halo)"><animate attributeName="r" values="105;145;105" dur="8s" repeatCount="indefinite"/></circle>
+  <circle cx="1040" cy="170" r="130" fill="url(#halo2)"><animate attributeName="r" values="110;150;110" dur="9s" repeatCount="indefinite"/></circle>
+  <path d="M-100 0 L-30 0 L-300 190 L-370 190Z" fill="#A78BFA" opacity=".04"><animateTransform attributeName="transform" type="translate" values="0 0;1700 0" dur="11s" repeatCount="indefinite"/></path>
+  <g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+   <g><circle cx="210" cy="78" r="27" fill="#211B38" stroke="#A78BFA" stroke-width="2"/><text x="210" y="86" fill="#D8B4FE" font-size="24">01</text><text x="210" y="137" fill="#F4F4F8" font-size="23" font-weight="700">LEARN BY BUILDING</text><circle cx="210" cy="78" r="35" fill="none" stroke="#A78BFA" opacity=".6"><animate attributeName="r" values="30;42;30" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values=".6;0;.6" dur="3s" repeatCount="indefinite"/></circle></g>
+   <path d="M390 78H475" stroke="url(#g)" stroke-width="2" stroke-dasharray="7 7"><animate attributeName="stroke-dashoffset" values="0;-28" dur="1.5s" repeatCount="indefinite"/></path>
+   <circle r="3" fill="#22D3EE"><animateMotion dur="1.7s" repeatCount="indefinite" path="M390 78 L475 78"/></circle>
+   <circle r="2.5" fill="#A78BFA" opacity=".8"><animateMotion dur="1.7s" begin=".85s" repeatCount="indefinite" path="M390 78 L475 78"/></circle>
+   <g><circle cx="600" cy="78" r="27" fill="#211B38" stroke="#22D3EE" stroke-width="2"/><text x="600" y="86" fill="#67E8F9" font-size="24">02</text><text x="600" y="137" fill="#F4F4F8" font-size="23" font-weight="700">UNDERSTAND BY EXPERIMENTING</text><circle cx="600" cy="78" r="35" fill="none" stroke="#22D3EE" opacity=".6"><animate attributeName="r" values="30;42;30" dur="3s" begin="1s" repeatCount="indefinite"/><animate attributeName="opacity" values=".6;0;.6" dur="3s" begin="1s" repeatCount="indefinite"/></circle><circle cx="600" cy="78" r="40" fill="none" stroke="#22D3EE" stroke-opacity=".3" stroke-dasharray="3 8"><animateTransform attributeName="transform" type="rotate" from="0 600 78" to="360 600 78" dur="12s" repeatCount="indefinite"/></circle></g>
+   <path d="M790 78H875" stroke="url(#g)" stroke-width="2" stroke-dasharray="7 7"><animate attributeName="stroke-dashoffset" values="0;-28" dur="1.5s" repeatCount="indefinite"/></path>
+   <circle r="3" fill="#A78BFA"><animateMotion dur="1.7s" repeatCount="indefinite" path="M790 78 L875 78"/></circle>
+   <circle r="2.5" fill="#22D3EE" opacity=".8"><animateMotion dur="1.7s" begin=".85s" repeatCount="indefinite" path="M790 78 L875 78"/></circle>
+   <g><circle cx="1000" cy="78" r="27" fill="#211B38" stroke="#A78BFA" stroke-width="2"/><text x="1000" y="86" fill="#D8B4FE" font-size="24">03</text><text x="1000" y="137" fill="#F4F4F8" font-size="23" font-weight="700">IMPROVE THROUGH ITERATION</text><circle cx="1000" cy="78" r="35" fill="none" stroke="#A78BFA" opacity=".6"><animate attributeName="r" values="30;42;30" dur="3s" begin="2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".6;0;.6" dur="3s" begin="2s" repeatCount="indefinite"/></circle></g>
+  </g>
+  <path d="M48 172H1048" stroke="#39314F" stroke-opacity=".5" stroke-width="1"/>
+  <g><path d="M0 172H150" stroke="url(#g)" stroke-width="2" filter="url(#glow)"/><animateTransform attributeName="transform" type="translate" from="-170 0" to="1220 0" dur="8s" repeatCount="indefinite"/></g>
+  <g fill="#A78BFA">
+   <circle cx="340" cy="30" r="2" opacity=".5"><animate attributeName="opacity" values=".15;.9;.15" dur="3.2s" repeatCount="indefinite"/></circle>
+   <circle cx="520" cy="158" r="2" fill="#22D3EE" opacity=".4"><animate attributeName="opacity" values=".1;.8;.1" dur="4s" repeatCount="indefinite"/><animate attributeName="cy" values="158;148;158" dur="5.5s" repeatCount="indefinite"/></circle>
+   <circle cx="880" cy="30" r="2" fill="#22D3EE" opacity=".4"><animate attributeName="opacity" values=".15;.9;.15" dur="3.6s" repeatCount="indefinite"/></circle>
+   <circle cx="1130" cy="150" r="2" opacity=".4"><animate attributeName="opacity" values=".1;.75;.1" dur="4.4s" repeatCount="indefinite"/></circle>
+   <circle cx="760" cy="42" r="1.5" fill="#22D3EE" opacity=".4"><animate attributeName="opacity" values=".85;.15;.85" dur="3.9s" repeatCount="indefinite"/></circle>
+  </g>
+  <text x="398" y="32" fill="#22D3EE" opacity=".22" font-family="monospace" font-size="13">{ }<animateTransform attributeName="transform" type="translate" values="0 0;5 0;0 0" dur="4.5s" repeatCount="indefinite"/></text>
+  <circle cx="1070" cy="172" r="2" fill="#A78BFA"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
+  <text x="1172" y="175" text-anchor="end" fill="#A1A1B5" opacity=".6" font-family="monospace" font-size="8.5" letter-spacing="1.8">@hashanox/sdk</text>
+  <rect x="2.75" y="2.75" width="1194.5" height="184.5" rx="17.25" fill="none" stroke="url(#g)" stroke-width="1.5"><animate attributeName="stroke-opacity" values=".12;.6;.12" dur="6s" repeatCount="indefinite"/></rect>
+ </g>
+</svg>

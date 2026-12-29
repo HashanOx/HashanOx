@@ -175,6 +175,7 @@ function buildDashboard(data) {
     const height = day.count > 0 ? Math.max(4, Math.round((day.count / peak) * chartHeight)) : 2;
     return `${x.toFixed(1)},${(baseY - height).toFixed(1)}`;
   }).join(" ");
+  const trendPath = `M${trendPoints.replace(/ /g, " L")}`;
 
   const tickIndexes = [0, Math.floor(windowDays.length / 2), windowDays.length - 1];
   const tickLabels = tickIndexes.map((index, slot) => {
@@ -217,8 +218,10 @@ function buildDashboard(data) {
  <radialGradient id="halo" cx=".5" cy=".5" r=".5"><stop stop-color="#7C3AED" stop-opacity=".35"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>
  <radialGradient id="halo2" cx=".5" cy=".5" r=".5"><stop stop-color="#0891B2" stop-opacity=".28"/><stop offset="1" stop-color="#0891B2" stop-opacity="0"/></radialGradient>
  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#A78BFA" stroke-opacity=".045"/></pattern>
+ <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22D3EE" stop-opacity="0"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".2"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></linearGradient>
  <filter id="blur"><feGaussianBlur stdDeviation="26"/></filter>
  <clipPath id="frame"><rect width="1200" height="420" rx="24"/></clipPath>
+ <clipPath id="chartClip"><rect x="328" y="166" width="530" height="132"/></clipPath>
 </defs>
 <g clip-path="url(#frame)">
  <rect width="1200" height="420" fill="url(#bg)"/>
@@ -226,6 +229,14 @@ function buildDashboard(data) {
  <ellipse cx="1110" cy="10" rx="250" ry="150" fill="url(#halo)"><animate attributeName="opacity" values=".75;1;.75" dur="9s" repeatCount="indefinite"/></ellipse>
  <ellipse cx="30" cy="430" rx="260" ry="150" fill="url(#halo2)"><animate attributeName="opacity" values="1;.65;1" dur="7.5s" repeatCount="indefinite"/></ellipse>
  <path d="M-20 368 C180 330 330 400 540 354 S900 320 1220 356" fill="none" stroke="url(#accent)" stroke-opacity=".28" stroke-width="1.5" stroke-dasharray="7 13"><animate attributeName="stroke-dashoffset" values="0;-120;0" dur="11s" repeatCount="indefinite"/></path>
+ <circle r="2.4" fill="#22D3EE"><animateMotion dur="10s" repeatCount="indefinite" path="M-20 368 C180 330 330 400 540 354 S900 320 1220 356"/><animate attributeName="opacity" values=".3;1;.3" dur="2.6s" repeatCount="indefinite"/></circle>
+ <circle r="1.6" fill="#A78BFA"><animateMotion dur="14s" repeatCount="indefinite" path="M1220 356 S900 320 540 354 C330 400 180 330 -20 368"/></circle>
+ <g fill="#22D3EE">
+  <circle cx="132" cy="24" r="1.5"><animate attributeName="opacity" values=".15;.85;.15" dur="3.2s" repeatCount="indefinite"/></circle>
+  <circle cx="296" cy="372" r="1.3" fill="#A78BFA"><animate attributeName="opacity" values=".85;.15;.85" dur="4s" repeatCount="indefinite"/></circle>
+  <circle cx="932" cy="392" r="1.5"><animate attributeName="opacity" values=".15;.85;.15" dur="3.7s" repeatCount="indefinite"/></circle>
+  <circle cx="1082" cy="372" r="1.3" fill="#A78BFA"><animate attributeName="opacity" values=".85;.15;.85" dur="4.3s" repeatCount="indefinite"/></circle>
+ </g>
 
  <!-- header -->
  <g>
@@ -261,6 +272,8 @@ ${metricCards}
   <line x1="334" y1="236" x2="850" y2="236" stroke="${gridLine}" stroke-opacity=".55" stroke-dasharray="3 6"/>
   <line x1="334" y1="174" x2="850" y2="174" stroke="${gridLine}" stroke-opacity=".55" stroke-dasharray="3 6"/>
   <polyline points="${trendPoints}" fill="none" stroke="url(#accent)" stroke-width="1.3" stroke-opacity=".5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle r="2.4" fill="#22D3EE"><animateMotion dur="9s" repeatCount="indefinite" path="${trendPath}"/><animate attributeName="opacity" values=".4;1;.4" dur="2s" repeatCount="indefinite"/></circle>
+  <g clip-path="url(#chartClip)"><rect x="0" y="166" width="30" height="132" fill="url(#beam)" opacity=".6"><animateTransform attributeName="transform" type="translate" values="0 0;550 0;0 0" dur="8s" repeatCount="indefinite"/></rect></g>
 ${bars}
   ${tickLabels}
  </g>
@@ -276,8 +289,9 @@ ${languageNote}
  <!-- footer -->
  <line x1="48" y1="358" x2="1152" y2="358" stroke="#39314F" stroke-opacity=".55"/>
  <text x="48" y="382" fill="${muted}" font-family="monospace" font-size="8.5" letter-spacing="1">DATA // GITHUB PUBLIC API + CONTRIBUTION CALENDAR + NPM REGISTRY</text>
- <circle cx="600" cy="378" r="2" fill="#A78BFA"><animate attributeName="opacity" values=".2;1;.2" dur="2.8s" repeatCount="indefinite"/></circle>
- <circle cx="620" cy="378" r="2" fill="#22D3EE"><animate attributeName="opacity" values="1;.2;1" dur="3.2s" repeatCount="indefinite"/></circle>
+ <circle cx="546" cy="378" r="2" fill="#A78BFA"><animate attributeName="opacity" values=".2;1;.2" dur="2.8s" repeatCount="indefinite"/></circle>
+ <text x="600" y="382" text-anchor="middle" fill="${muted}" font-family="monospace" font-size="8.5" letter-spacing="1.6">@hashanox/sdk</text>
+ <circle cx="654" cy="378" r="2" fill="#22D3EE"><animate attributeName="opacity" values="1;.2;1" dur="3.2s" repeatCount="indefinite"/></circle>
  <text x="1152" y="382" text-anchor="end" fill="${muted}" font-family="monospace" font-size="8.5" letter-spacing="1">REFRESHED BY GITHUB ACTIONS</text>
  <rect x="1" y="1" width="1198" height="418" rx="23" fill="none" stroke="#39314F" stroke-width="1.5"/>
  <rect x="1" y="1" width="1198" height="418" rx="23" fill="none" stroke="url(#accent)" stroke-width="1.8" stroke-opacity=".55" stroke-dasharray="140 1140"><animate attributeName="stroke-dashoffset" values="0;-1280" dur="14s" repeatCount="indefinite"/></rect>

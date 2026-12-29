@@ -22,7 +22,7 @@
 
 I'm **Hashan Chamuditha**, a self-taught independent developer who likes to understand how software and systems really work — not just how to use them.
 
-I build practical projects, explore systems and internals, and improve through hands-on experimentation, debugging and iteration. Real-world problems are my favourite way to learn.
+I build practical projects, explore systems and internals, and improve through hands-on experimentation, debugging and iteration. Real-world problems are my favourite way to learn. The same loop shapes **[`@hashanox/sdk`](https://www.npmjs.com/package/@hashanox/sdk)**, my open-source multi-platform bot SDK — small, tested, and built in public.
 
 <img src="assets/section-divider.svg" alt="" width="100%">
 

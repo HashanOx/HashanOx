@@ -16,6 +16,10 @@ const showcasePath = path.join(root, "assets", "animations", "technology-showcas
 const terminalPath = path.join(root, "assets", "animations", "terminal.svg");
 const focusPath = path.join(root, "assets", "animations", "focus-grid.svg");
 const orbitPath = path.join(root, "assets", "animations", "orbit-sdk.svg");
+const dividerPath = path.join(root, "assets", "section-divider.svg");
+const footerPath = path.join(root, "assets", "footer.svg");
+const privatePath = path.join(root, "assets", "private-work.svg");
+const mindsetPath = path.join(root, "assets", "mindset.svg");
 
 function fail(message) {
   console.error(`[asset-generator] ${message}`);
@@ -25,7 +29,7 @@ if (!fs.existsSync(configPath)) fail("Missing config/profile-config.json");
 let config;
 try { config = JSON.parse(fs.readFileSync(configPath, "utf8")); }
 catch (error) { fail(`Could not parse profile-config.json: ${error.message}`); }
-for (const file of [bannerPath, showcasePath, terminalPath, focusPath, orbitPath]) {
+for (const file of [bannerPath, showcasePath, terminalPath, focusPath, orbitPath, dividerPath, footerPath, privatePath, mindsetPath]) {
   if (!fs.existsSync(file)) fail(`Missing animated asset: ${path.relative(root, file)}`);
 }
 const xml = (value) => String(value ?? "").replace(/[<>&"']/g, (c) => ({
@@ -38,6 +42,10 @@ let showcase = fs.readFileSync(showcasePath, "utf8");
 let terminal = fs.readFileSync(terminalPath, "utf8");
 let focus = fs.readFileSync(focusPath, "utf8");
 let orbit = fs.readFileSync(orbitPath, "utf8");
+let divider = fs.readFileSync(dividerPath, "utf8");
+let footer = fs.readFileSync(footerPath, "utf8");
+let privateWork = fs.readFileSync(privatePath, "utf8");
+let mindset = fs.readFileSync(mindsetPath, "utf8");
 
 function setTextAt(svg, x, y, value, label) {
   const re = new RegExp(`(<text\\b[^>]*\\bx="${x}"[^>]*\\by="${y}"[^>]*>)[^<]*(</text>)`);
@@ -68,6 +76,10 @@ for (const [from, to] of replacements) {
     terminal = terminal.replace(new RegExp(escaped, "g"), xml(to));
     focus = focus.replace(new RegExp(escaped, "g"), xml(to));
     orbit = orbit.replace(new RegExp(escaped, "g"), xml(to));
+    divider = divider.replace(new RegExp(escaped, "g"), xml(to));
+    footer = footer.replace(new RegExp(escaped, "g"), xml(to));
+    privateWork = privateWork.replace(new RegExp(escaped, "g"), xml(to));
+    mindset = mindset.replace(new RegExp(escaped, "g"), xml(to));
   }
 }
 const defaults = ["JavaScript", "TypeScript", "HTML", "CSS", "Python", "C++", "Bash", "Docker"];
@@ -98,4 +110,8 @@ fs.writeFileSync(showcasePath, showcase);
 fs.writeFileSync(terminalPath, terminal);
 fs.writeFileSync(focusPath, focus);
 fs.writeFileSync(orbitPath, orbit);
+fs.writeFileSync(dividerPath, divider);
+fs.writeFileSync(footerPath, footer);
+fs.writeFileSync(privatePath, privateWork);
+fs.writeFileSync(mindsetPath, mindset);
 console.log("Updated profile text, theme, light/dark banners, and technology labels while preserving SVG animations.");
